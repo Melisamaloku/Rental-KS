@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental KS - Rent a Car</title>
+    <link rel="stylesheet" href="contact.css">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+    (function(){
+        emailjs.init({
+            publicKey: "IyzrrMLeesthFmSC7",
+        });
+    })();
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Rental KS</h1>
+            <div class="burger" id="burger">&#9776;</div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="aboutUs.html">About Us</a></li>
+                    <li><a href="prishtina.html">Rentacar Prishtina</a></li>
+                    <li><a href="sixt.html">Rentacar Sixt</a></li>
+                    <li><a href="orange.html">Rentacar Orange</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="favorite.html"><img class="favoriteImg " src="favorite.png" alt="favorite"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="contact-form">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="surname">Your Surname</label>
+            <input type="text" id="surname" name="surname" placeholder="Enter your surname" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            
+            <label for="email">Phone Number</label>
+            <input type="number" id="number" name="number" placeholder="Enter your number" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter the subject" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+            <button type="button" onclick="submitForm()">Send Message</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Rental KS, All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>

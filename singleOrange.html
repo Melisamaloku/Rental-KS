@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental KS - Rent a Car</title>
+    <link rel="stylesheet" href="singelPrishtina.css">
+</head>
+<body>
+    <div id="carDetails"></div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const carId = urlParams.get('id');
+
+        fetch('orange.json')
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.json();
+            })
+            .then((data) => {
+                const car = data.cards.find(car => car.id === parseInt(carId, 10));
+
+                if (car) {
+                    const container = document.getElementById('carDetails');
+                    const card = document.createElement('div');
+                    card.className = 'car-card';
+                    card.innerHTML = `
+                        <div class="div1">
+                            <div>
+                                <img src="${car.img}" alt="${car.name}">
+                                <h1>${car.name}</h1>
+                            </div>
+                            <p>${car.Summary}</p>
+                            <div>
+                                <p>${car.price}</p>
+                            </div>
+                        </div>
+                        <div class="div2">
+                            <h2>RESERVE YOUR CAR</h2>
+                            <form id="reservationForm">
+                                <input type="text" id="firstName" name="firstName" placeholder="First Name:" required><br><br>
+                                <input type="text" id="lastName" name="lastName" placeholder="Last Name:" required><br><br>
+                                <input type="email" id="email" name="email" placeholder="Email:" required><br><br>
+                                <input type="tel" id="phone" name="phone" placeholder="Phone Number:" required><br><br>
+                                <input type="date" id="date" name="date" placeholder="Reservation Date:" required><br><br>
+                                <input type="time" id="time" name="time" placeholder="Reservation Time:" required><br><br>
+                                <input class="submit" type="submit" value="Reserve Now">
+                            </form>
+                        </div>
+                    `;
+
+                    container.appendChild(card);
+
+                    // Add event listener for form submission
+                    const form = document.getElementById('reservationForm');
+                    form.addEventListener('submit', function(event) {
+                        event.preventDefault(); // Prevent the default form submission
+
+                        // Save form data to local storage
+                        const formData = {
+                            firstName: document.getElementById('firstName').value,
+                            lastName: document.getElementById('lastName').value,
+                            email: document.getElementById('email').value,
+                            phone: document.getElementById('phone').value,
+                            date: document.getElementById('date').value,
+                            time: document.getElementById('time').value
+                        };
+                        localStorage.setItem('reservationData', JSON.stringify(formData));
+
+                        // Alert the user
+                        alert('Your reservation has been saved!');
+
+                        // Clear the form
+                        form.reset();
+                    });
+                } else {
+                    console.error('Car not found');
+                }
+            })
+            .catch((error) => {
+                console.error('There was a problem with the fetch operation:', error);
+            });
+    </script>
+</body>
+</html>

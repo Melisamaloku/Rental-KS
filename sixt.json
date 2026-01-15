@@ -1,0 +1,112 @@
+{
+    "cards": [
+      {
+        "id": 1,
+        "name": "TOYOTA AYGO",
+        "Summary": "Mini Sedan Manual",
+        "img": "sixt/id1.png",
+        "price": "€24.60/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 2,
+        "name": "KIA RIO",
+        "Summary": "Economy Sedan Manual",
+        "img": "sixt/id2.png",
+        "price": "€27.59/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 3,
+        "name": "OPEL CORSA",
+        "Summary": "Economy Sedan Manual",
+        "img": "sixt/id3.png",
+        "price": "€29.84/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 4,
+        "name": "KIA RIO",
+        "Summary": "Economy Sedan Automatic",
+        "img": "sixt/id4.png",
+        "price": "€30.35/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 5,
+        "name": "VW GOLF",
+        "Summary": "Compact Sedan Manual",
+        "img": "sixt/id5.png",
+        "price": "€32.37/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 6,
+        "name": "KIA STONIC 1.4",
+        "Summary": "Compact Sedan Automatic",
+        "img": "sixt/id6.png",
+        "price": "€33.16/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 7,
+        "name": "KIA CEED",
+        "Summary": "Compact Sedan Sutomatic",
+        "img": "sixt/id7.png",
+        "price": "€43.17/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 8,
+        "name": "RENAULT FLUENCE",
+        "Summary": "Midsize Sedan Manual",
+        "img": "sixt/id8.png",
+        "price": "€68.52/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 9,
+        "name": "VW GOLF 7",
+        "Summary": "Compact Sedan Manual",
+        "img": "sixt/id9.png",
+        "price": "€78.47/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 10,
+        "name": "VW GOLF 8",
+        "Summary": "Compact Sedan Manual",
+        "img": "sixt/id10.png",
+        "price": "€78.47/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 11,
+        "name": "VW GOLF 7",
+        "Summary": "Standard Multiseater Manual",
+        "img": "sixt/id11.png",
+        "price": "€90.80/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      },
+      {
+        "id": 12,
+        "name": "MERCEDES BENZ VITO",
+        "Summary": "Full-size Van Manual",
+        "img": "sixt/id12.png",
+        "price": "€91.59/day",
+        "blackH": "sixt/blackH.webp",
+        "redH": "sixt/redH.png"
+      }
+    ]
+}

@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    line-height: 1;
+}
+
+header {
+    background-color: black;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.favoriteImg{
+    width: 20px;
+    margin-left: 60px;
+}
+
+header h1 {
+    color: white;
+    font-size: 40px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    border-bottom: 2px solid white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding-top: 35px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.map-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.map-container h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: white;
+    color: black;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.mainDiv{
+    margin-bottom: 150px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.secondDiv{
+    width: 80%;
+    height: auto;
+}
+
+.secondDiv h1{
+    font-size: 50px;
+    padding-bottom: 25px;
+    padding-top: 100px;
+}
+
+.secondDiv p{
+    font-size: 22px;
+}
+
+.secondDiv ul{
+    padding-left: 50px;
+    padding-top: 20px;
+}
+
+.secondDiv ul li{
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.burger {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    margin: 0 15px;
+}
+
+@media (max-width: 1170px) {
+    .burger {
+        display: block;
+        margin-top: 20px;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background-color: black;
+        position: absolute;
+        width: 100%;
+        top: 70px;
+        left: 0;
+    }
+
+    nav ul.show {
+        display: flex;
+        position: absolute;
+    }
+}

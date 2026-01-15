@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #fff;
+    line-height: 1;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: black;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    color: white;
+    font-size: 40px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    border-bottom: 2px solid white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding-top: 35px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-form {
+    background-color: #fff;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    border-radius: 5px;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+.contact-form h2 {
+    margin-bottom: 20px;
+    font-size: 35px;
+    font-weight: bold;
+    color: black;
+}
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid black;
+    border-radius: 4px;
+    box-sizing: border-box;
+    color: black;
+    font-size: 15px;
+}
+
+.contact-form input::placeholder, .contact-form textarea::placeholder {
+    color: black;
+}
+
+.contact-form button {
+    background-color: black;
+    color: white;
+    padding: 15px 23px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.4s ease;
+}
+
+.contact-form button:hover {
+    background-color: #ccc;
+    color: black;
+    font-weight: bold;
+}
+
+.favoriteImg{
+    width: 20px;
+    margin-left: 60px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    box-shadow: 0 -10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.burger {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    margin: 0 15px;
+}
+
+@media (max-width: 1170px) {
+    .burger {
+        display: block;
+        margin-top: 20px;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background-color: black;
+        position: absolute;
+        width: 100%;
+        top: 70px;
+        left: 0;
+    }
+
+    nav ul.show {
+        display: flex;
+        position: absolute;
+    }
+}

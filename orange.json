@@ -1,0 +1,112 @@
+{
+    "cards": [
+      {
+        "id": 1,
+        "name": "SKODA KAMIQ",
+        "Summary": "2024 Automatic",
+        "img": "orange/id1.jpeg",
+        "price": "€63.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 2,
+        "name": "SKODA SCALA",
+        "Summary": "2023 Automatic",
+        "img": "orange/id2.jpeg",
+        "price": "€40.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 3,
+        "name": "VOLKSWAGEN GOLF 8",
+        "Summary": "2023 Automatic",
+        "img": "orange/id3.jpg",
+        "price": "€60.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 4,
+        "name": "VOLKSWAGEN POLO+",
+        "Summary": "2023 Manual",
+        "img": "orange/id4.jpg",
+        "price": "40.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 5,
+        "name": "SKODA KAMIQ",
+        "Summary": "2023 Automatic",
+        "img": "orange/id5.jpeg",
+        "price": "€63.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 6,
+        "name": "SKODA OKTAVIA",
+        "Summary": "2022 Automatic",
+        "img": "orange/id6.jpg",
+        "price": "€54.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 7,
+        "name": "FORD FIESTA+",
+        "Summary": "2022 Manual",
+        "img": "orange/id7.jpg",
+        "price": "€36.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 8,
+        "name": "PEUGEOT 208",
+        "Summary": "2022 Automatic",
+        "img": "orange/id8.jpeg",
+        "price": "€55.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 9,
+        "name": "PEUGEOT 308",
+        "Summary": "2022 Automatic",
+        "img": "orange/id9.jpg",
+        "price": "€45.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 10,
+        "name": "MERCEDES BENZ GLE 400d",
+        "Summary": "2022 Automatic",
+        "img": "orange/id10.jpg",
+        "price": "€500.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 11,
+        "name": "VOLKSWAGEN POLO+",
+        "Summary": "2022 Automatic",
+        "img": "orange/id11.jpg",
+        "price": "€40.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      },
+      {
+        "id": 12,
+        "name": "VOLKSWAGEN TIGUAN",
+        "Summary": "2022 Automatic",
+        "img": "orange/id12.jpg",
+        "price": "80.00/day",
+        "blackH": "orange/blackH.webp",
+        "redH": "orange/redH.png"
+      }
+    ]
+}

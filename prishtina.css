@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+header {
+    background-color: black;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    color: white;
+    font-size: 40px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    border-bottom: 2px solid white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding-top: 35px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.mainDiv {
+    padding: 120px;
+}
+
+.car-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.car-card {
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 1);
+    transition: transform 0.5s;
+}
+
+.car-card:hover {
+    transform: scale(1.05);
+}
+
+.car-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.head2{
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 25px;
+    padding-top: 15px;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.summary{
+    font-weight: bold;
+    font-size: 20px;
+    padding-top: 5px;
+    color: black;
+}
+
+.heart-img{
+    width: 10px;
+}
+
+.heart-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    margin-left: 15px;
+}
+
+.favoriteImg{
+    width: 20px;
+    margin-left: 60px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 25px;
+    padding-bottom: 27px;
+    box-shadow: 0 -10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.burger {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    margin: 0 15px;
+}
+
+@media (max-width: 1170px) {
+    .burger {
+        display: block;
+        margin-top: 20px;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background-color: black;
+        position: absolute;
+        width: 100%;
+        top: 70px;
+        left: 0;
+    }
+
+    nav ul.show {
+        display: flex;
+        position: absolute;
+    }
+}

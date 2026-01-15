@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental KS - Rent a Car</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <h2 id="form-title">Sign Up</h2>
+
+        <div id="signup-form" class="form-group">
+            <input type="text" id="signup-name" placeholder="Enter Name" required>
+            <input type="email" id="signup-email" placeholder="Enter Email" required>
+            <input type="password" id="signup-password" placeholder="Enter Password" required>
+            <input type="password" id="signup-confirm-password" placeholder="Confirm Password" required>
+            <button onclick="signup()">Sign Up</button>
+        </div>
+
+        <div id="login-form" class="form-group" style="display:none;">
+            <input type="text" id="signup-name" placeholder="Enter Name" required>
+            <input type="email" id="login-email" placeholder="Enter Email" required>
+            <input type="password" id="login-password" placeholder="Enter Password" required>
+            <input type="password" id="signup-confirm-password" placeholder="Confirm Password" required>
+            <button onclick="login()">Log In</button>
+        </div>
+
+        <button class="toggle-btn" onclick="toggleForm()">Switch to Log In</button>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

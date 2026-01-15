@@ -1,0 +1,112 @@
+{
+    "cards": [
+      {
+        "id": 1,
+        "name": "SKODA FABIA",
+        "Summary": "2017 Manual",
+        "img": "prishtina/id1.jpg",
+        "price": "€40.25/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 2,
+        "name": "VOLKSWAGEN GOLF 7",
+        "Summary": "2017 Manual",
+        "img": "prishtina/id2.jpg",
+        "price": "€40.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 3,
+        "name": "FORD FIESTA",
+        "Summary": "2017 Manual",
+        "img": "prishtina/id3.jpg",
+        "price": "€40.25/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 4,
+        "name": "AUDI Q5",
+        "Summary": "2018 Automatic",
+        "img": "prishtina/id4.jpg",
+        "price": "€150.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 5,
+        "name": "VOLKSWAGEN TOUAREG",
+        "Summary": "2022 Automatic",
+        "img": "prishtina/id5.jpg",
+        "price": "€325.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 6,
+        "name": "TOURAN",
+        "Summary": "2013 Automatic",
+        "img": "prishtina/id6.jpg",
+        "price": "€70.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 7,
+        "name": "VOLKSWAGEN POLO",
+        "Summary": "2020 Automatic",
+        "img": "prishtina/id7.jpeg",
+        "price": "€40.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 8,
+        "name": "VOLKSWAGEN GOLF 8",
+        "Summary": "2021 Automatic",
+        "img": "prishtina/id8.jpg",
+        "price": "€60.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 9,
+        "name": "BMW 320d xDrive",
+        "Summary": "2022 Automatic",
+        "img": "prishtina/id9.jpg",
+        "price": "€120.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 10,
+        "name": "VOLKSWAGEN TIGUAN",
+        "Summary": "2022 Automatic",
+        "img": "prishtina/id10.jpg",
+        "price": "€80.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 11,
+        "name": "VOLKSWAGEN POLO+",
+        "Summary": "2022 Automatic",
+        "img": "prishtina/id11.jpg",
+        "price": "€40.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      },
+      {
+        "id": 12,
+        "name": "MERCEDES BENZ GLE 400d",
+        "Summary": "2022 Automatic",
+        "img": "prishtina/id12.jpg",
+        "price": "€500.00/day",
+        "blackH": "prishtina/blackH.webp",
+        "redH": "prishtina/redH.png"
+      }
+    ]
+}
